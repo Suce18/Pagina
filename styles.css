@@ -1,0 +1,84 @@
+body {
+   margin: 10;
+  padding: 10;
+  font-family: 'Georgia', cursive; /*fuente del texto*/
+  background: linear-gradient(to bottom, #a05555, #cfb2b2); /*cambio de color de texto*/
+  color: #ffffff;
+  text-align: center;
+  background-image: url('images/hogwarts-background.jpg'); /* Puedes cambiar esta imagen */
+  background-size: cover;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+header {  
+  background-color: rgb(136, 33, 45); /*fondo de la parte del titulo*/
+  padding: 40px 0 ;
+  box-shadow: 0 0 100px #732525; /*Sombras bajo el título*/
+  border-bottom: 4px solid rgb(255, 255, 255);  /*Línia sobre la sombra*/
+}
+
+header h1 { 
+  font-size: 4rem;
+  color:  #f6ffb0dc; /*fuente h1*/
+  text-shadow: 2px 2px 10px rgb(0, 0, 0);
+  margin: 0;
+} 
+
+/* Barra mágica o navegación */
+nav {
+  background-color: rgb(227, 201, 150);
+  padding: 15px;
+}
+
+nav a {
+  color: #975050;
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 1.2rem;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #934545;
+}
+
+/* Contenido principal */
+main {
+  padding: 40px;
+  background-color: rgba(21, 17, 17, 0.495);
+  margin: 30px auto;
+  max-width: 800px;
+  border-radius: 15px;
+  box-shadow: 0 0 50px rgba(34, 28, 28, 0.1);
+}
+
+/* Botones mágicos */
+button {
+  background-color: #473285;
+  color: rgb(163, 7, 7);
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 0 70px #882b2b;
+  transition: transform 0.2s, background-color 0.3s;
+} 
+
+button:hover {
+  transform: scale(1.1);
+  background-color: #ffc600;
+  color: black;
+}
+
+/* Footer */
+footer {
+  background-color: rgba(158, 68, 68, 0.85);
+  color: #f3f3f3;
+  padding: 30px 0;
+  text-align: center;
+  font-size: 14px;
+  border-top: 2px solid gold;
+  box-shadow: 0 -4px 10px rgba(1, 1, 1, 0.4);
+}
